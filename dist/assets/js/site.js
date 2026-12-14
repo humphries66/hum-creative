@@ -617,6 +617,20 @@
       '/assets/img/work/secret-show/social.jpg':         [1600, 900],
       '/assets/img/work/secret-show/web.jpg':            [1600, 1066],
       '/assets/img/work/secret-show/wordmark.jpg':       [1600, 900],
+      '/assets/img/work/wb-sweets/colour.jpg':           [1800, 1012],
+      '/assets/img/work/wb-sweets/cover.jpg':            [1400, 787],
+      '/assets/img/work/wb-sweets/cups.jpg':             [1600, 900],
+      '/assets/img/work/wb-sweets/drawings.jpg':         [1800, 1012],
+      '/assets/img/work/wb-sweets/family.jpg':           [1800, 1012],
+      '/assets/img/work/wb-sweets/frame.jpg':            [1600, 900],
+      '/assets/img/work/wb-sweets/mark.jpg':             [1800, 1012],
+      '/assets/img/work/wb-sweets/one-ink.jpg':          [1800, 1012],
+      '/assets/img/work/wb-sweets/pattern.jpg':          [1800, 1012],
+      '/assets/img/work/wb-sweets/texture.jpg':          [1800, 1012],
+      '/assets/img/work/wb-sweets/tshirt.jpg':           [1600, 900],
+      '/assets/img/work/wb-sweets/type.jpg':             [1800, 1012],
+      '/assets/img/work/wb-sweets/web-flow.jpg':         [1800, 1012],
+      '/assets/img/work/wb-sweets/web-system.jpg':       [1800, 1012],
       '/assets/img/work/wilsons/boxes.jpg':              [1600, 1200],
       '/assets/img/work/wilsons/cover.jpg':              [1400, 787],
       '/assets/img/work/wilsons/favorites.jpg':          [1800, 1125],
@@ -642,6 +656,70 @@
     // Placeholder data - real projects replace this array later. Every
     // downstream piece (cards, dialog) renders purely from this shape.
     var PROJECTS = [
+      {
+        id: 'wb-sweets',
+        title: 'WB Sweets',
+        category: 'Identity & website',
+        /* The white and honey stack on Main Street Navy under the site's
+           halftone wood grain. The logo stays inside the middle 590px, so
+           the 3:4 card and the 2.29:1 detail band both show it whole. */
+        coverImage: '/assets/img/work/wb-sweets/cover.jpg',
+        description: 'WB Sweets is a new shop in downtown Perry, Georgia. It puts fresh bakes, good coffee and Georgia-made gifts in one place. It needed a look that felt like it had always belonged downtown.\n\nWe built the identity from scratch. The heavy W.B. holds the sign and the cup. The script Sweets brings the sugar. A crest with a coffee mug and wildflowers carries the town name. Navy, cream and gold tie it all together.\n\nThen we built the website around one stop. Order ahead, build your own drink and pay before you park. Orders run through Square and wait at the counter. The drink builder draws your cup as you pick, then asks you to name it. We write that name on the bag.\n\nThe cup says the rest: Meet me in Perry.',
+        galleryImages: [
+          { heading: 'The mark' },
+          /* Every board is 16:9 and built from the WB Sweets design system:
+             the real logo and drawing files on the six brand colours, with
+             the site's halftone wood grain laid over each field. */
+          { src: '/assets/img/work/wb-sweets/mark.jpg',
+            alt: 'The WB Sweets primary stack, navy W.B. over a honey script Sweets, on buttercream, beside three colourways on navy, honey and espresso.' },
+          { row: [
+            { src: '/assets/img/work/wb-sweets/family.jpg',
+              alt: 'Six marks on six tiles: horizontal, signature script, framed badge, one-colour logotype, the Meet Me in Perry line and the long wordmark.' },
+            { src: '/assets/img/work/wb-sweets/frame.jpg',
+              alt: 'The script W.B. Sweets lockup in cream and gold inside an ornamental gold frame, over a navy-toned photo of a bakery case.' }
+          ] },
+          { heading: 'In the shop' },
+          { row: [
+            { src: '/assets/img/work/wb-sweets/cups.jpg',
+              alt: 'Meet Me in Perry set in navy on kraft paper, beside three coffee cups in navy and white carrying the script logo and a gold coffee branch.' },
+            { src: '/assets/img/work/wb-sweets/tshirt.jpg',
+              alt: 'A navy t-shirt on a hanger printed with the gold crest, beside the W.B. Sweets wordmark in cream and orange on dark wood.' }
+          ] },
+          { heading: 'The drawings' },
+          { src: '/assets/img/work/wb-sweets/drawings.jpg',
+            alt: 'Eighteen hand-cut drawings in buttercream on navy: cinnamon roll, loaf, cupcake, croissant, strawberry, pretzel, whisk, oven mitt, piping bag and more.' },
+          { row: [
+            { src: '/assets/img/work/wb-sweets/one-ink.jpg',
+              alt: 'One ink, one ground: a navy cinnamon roll on honey and a buttercream mint sprig on pecan.' },
+            { src: '/assets/img/work/wb-sweets/pattern.jpg',
+              alt: 'A repeat pattern of the drawings in navy and brown, tilted at loose angles on buttercream.' }
+          ] },
+          { heading: 'The system' },
+          { row: [
+            { src: '/assets/img/work/wb-sweets/colour.jpg',
+              alt: 'The palette as full-height bands: Main Street Navy, Honey, Pecan, Espresso, Buttercream and Sugar, each with its values.' },
+            { src: '/assets/img/work/wb-sweets/type.jpg',
+              alt: 'Typography: Gin and Tonic for display, Josefin Sans in tracked caps for labels and Helvetica Neue for body copy.' }
+          ] },
+          { src: '/assets/img/work/wb-sweets/texture.jpg',
+            alt: 'Lay the colour, then the grain: Cake Donuts over honey wood rings on navy, Coffee over espresso planks on pecan, and Pecans over pecan grit on honey.' },
+          { heading: 'The website' },
+          /* Two scenes, not a stack of screenshots: each layers desktop and
+             phone captures from the build so the pages read as one system. */
+          { src: '/assets/img/work/wb-sweets/web-system.jpg',
+            alt: 'The WB Sweets homepage in a browser on honey wood grain, overlapped by two phones: the drink builder at Name your drink and the order bag with three drinks and pickup fields.' },
+          { src: '/assets/img/work/wb-sweets/web-flow.jpg',
+            alt: 'The Order Ahead menu in a browser, overlapped by the What Y’all Drinking? builder with a whipped frozen drink, and a phone showing the menu’s Pecan Latte card.' },
+          { credits: {
+            items: ['Visual identity + logo', 'Logo suite', 'Illustration',
+                    'Pattern + texture', 'Palette + type', 'Design system',
+                    'Cup design', 'Merch design',
+                    'Website design + build', 'Drink builder',
+                    'Order-ahead checkout', 'Square pickup ordering'],
+            note: 'Perry, GA'
+          } }
+        ]
+      },
       {
         id: 'wilsons',
         title: 'Wilson’s Bakery',
